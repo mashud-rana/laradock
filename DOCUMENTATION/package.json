@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": false,
   "scripts": {
-    "start": "docusaurus start",
+    "start": "node init && docusaurus start",
     "deploy": "docusaurus build && gh-pages -d build",
     "docusaurus": "docusaurus",
-    "build": "docusaurus build",
+    "build": "node init && docusaurus build",
     "swizzle": "docusaurus swizzle",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
